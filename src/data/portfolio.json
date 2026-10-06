@@ -1,0 +1,132 @@
+{
+  "hero": {
+    "title": "Frontend Engineer",
+    "name": "Bramhanandam Reddy",
+    "location": "Bengaluru, India",
+    "tagline": "4+ years building scalable, high-performance web applications with React, Next.js & TypeScript",
+    "linkedinUrl": "https://www.linkedin.com/in/bramhanandam-reddy"
+  },
+  "summary": "Frontend Engineer with 4+ years of experience designing and delivering scalable, high-performance web applications using ReactJS, Next.js, and TypeScript. Strong expertise in modern frontend architecture, state management, server-side rendering, and performance optimization. Proven track record of enhancing application speed, improving user experience, and building accessible, SEO-optimized interfaces for production-scale environments.",
+  "skillGroups": [
+    {
+      "title": "Frontend",
+      "items": [
+        "React (Hooks, Context API)",
+        "Next.js",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Material UI"
+      ]
+    },
+    {
+      "title": "State & APIs",
+      "items": [
+        "Redux Toolkit",
+        "React Query",
+        "REST APIs",
+        "GraphQL",
+        "Axios",
+        "Apollo Client"
+      ]
+    },
+    {
+      "title": "Testing & Performance",
+      "items": [
+        "Jest",
+        "React Testing Library",
+        "Cypress",
+        "Cucumber",
+        "Code Splitting",
+        "Lazy Loading",
+        "Memoization",
+        "Webpack",
+        "Babel"
+      ]
+    },
+    {
+      "title": "Design & Tools",
+      "items": [
+        "Figma",
+        "SEO",
+        "Responsive Design",
+        "Cross-Browser",
+        "Git",
+        "CI/CD",
+        "Agile/Scrum"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Frontend Developer",
+      "company": "Gloify",
+      "location": "Bengaluru",
+      "period": "Jan 2025 – Present",
+      "bullets": [
+        "Delivered 15+ responsive UI modules using ReactJS and TypeScript, increasing engagement by 20%.",
+        "Integrated 25+ RESTful APIs and streamlined asynchronous workflows, reducing load time by 30%.",
+        "Applied Redux Toolkit with React Hooks to centralize state management, cutting redundant API calls by 25%.",
+        "Enhanced Core Web Vitals (LCP, CLS, FID) by 35% through memoization, code splitting, and lazy loading."
+      ]
+    },
+    {
+      "role": "Frontend Developer",
+      "company": "Ajmera Infotech Pvt. Ltd.",
+      "location": "Bengaluru",
+      "period": "Mar 2024 – Dec 2024",
+      "bullets": [
+        "Built scalable React and Next.js applications with a focus on performance and maintainability.",
+        "Expanded reusable component libraries, accelerating feature releases by 25%.",
+        "Optimized RESTful API integrations and async data handling, reducing errors by 30%.",
+        "Executed SSR and SSG strategies using Next.js to boost SEO and first-page load speed."
+      ]
+    },
+    {
+      "role": "Frontend Developer",
+      "company": "Versatile Software",
+      "location": "Bengaluru",
+      "period": "Oct 2021 – Mar 2024",
+      "bullets": [
+        "Built and maintained 20+ dynamic UI components using ReactJS.",
+        "Modernized legacy JavaScript to ES6+ standards, improving maintainability by 25%.",
+        "Improved test coverage to 85% using Jest and React Testing Library."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "DartIQ – Cloud Migration & Cost Comparison Platform",
+      "summary": "DartIQ helps customers migrate applications and workloads to the cloud with a detailed comparison across Azure, AWS, and Google Cloud. The platform analyzes existing infrastructure—VM configuration, storage usage, network requirements, and cost—and recommends the most suitable provider based on performance, compatibility, and cost efficiency. After reviewing the comparison, the customer or MSP selects a provider, finalizes the migration plan, and proceeds with moving the workload to the chosen environment.",
+      "points": [
+        "Multi-cloud analysis across Azure, AWS, and Google Cloud to compare fit for real migration scenarios.",
+        "Infrastructure-aware inputs: VM sizing, storage footprint, networking needs, and cost factors to ground recommendations.",
+        "Workflow from assessment through decision: review comparisons, pick a provider, lock the migration plan, and execute the move.",
+        "Frontend: Next.js with a modern shadcn UI template; Redux Toolkit for global state; React Query for server data fetching and caching."
+      ]
+    },
+    {
+      "name": "Tandem Diabetes Healthcare Web Application",
+      "points": [
+        "Built healthcare dashboards for uploading and analyzing insulin pump data.",
+        "Integrated secure RESTful APIs to process medical readings and generate reports.",
+        "Delivered e-commerce workflows for purchasing medical accessories within the platform.",
+        "Strengthened responsive design and accessibility compliance for improved usability."
+      ]
+    }
+  ],
+  "education": {
+    "degree": "Master of Science ",
+    "institution": "Sri Venkateswara University, Tirupati",
+    "year": "2021"
+  },
+  "contact": {
+    "email": "bramhajanga@gmail.com",
+    "phone": "+91 8074551627",
+    "phoneHref": "tel:+918074551627",
+    "linkedinUrl": "https://www.linkedin.com/in/bramhanandam-reddy",
+    "location": "Bengaluru, India"
+  }
+}

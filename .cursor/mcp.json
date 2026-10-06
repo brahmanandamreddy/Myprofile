@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portfolio": {
+      "command": "node",
+      "args": ["./node_modules/tsx/dist/cli.mjs", "./mcp/portfolio-server.ts"]
+    }
+  }
+}
