@@ -5,7 +5,7 @@ const links = [
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
-  { href: "#resume-tailor", label: "Resume tailor" },
+
   { href: "#education", label: "Education" },
   { href: "#contact", label: "Contact" },
 ];
@@ -18,7 +18,7 @@ export default function Nav() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 flex items-center justify-between h-14">
         <a
           href="#"
-          className="font-semibold text-slate-800 hover:text-accent transition-colors"
+          className="font-semibold text-slate-800 hover:text-accent transition-colors -2 py-1 rounded-md"
         >
           BR
         </a>
