@@ -3,10 +3,10 @@
     "title": "Frontend Engineer",
     "name": "Bramhanandam Reddy",
     "location": "Bengaluru, India",
-    "tagline": "4+ years building scalable, high-performance web applications with React, Next.js & TypeScript",
-    "linkedinUrl": "https://www.linkedin.com/in/bramhanandam-reddy"
+    "tagline": "5+ years building scalable, high-performance web applications with React, Next.js & TypeScript",
+    "linkedinUrl": "https://linkedin.com/in/bramhanandamreddy-j-a60ab72a7"
   },
-  "summary": "Frontend Engineer with 4+ years of experience designing and delivering scalable, high-performance web applications using ReactJS, Next.js, and TypeScript. Strong expertise in modern frontend architecture, state management, server-side rendering, and performance optimization. Proven track record of enhancing application speed, improving user experience, and building accessible, SEO-optimized interfaces for production-scale environments.",
+  "summary": "Frontend Engineer with 5 years of experience designing and delivering scalable, high-performance web applications using ReactJS, Next.js, and TypeScript. Strong expertise in modern frontend architecture, state management, server-side rendering, and performance optimization. Proven track record of enhancing application speed, improving user experience, and building accessible, SEO-optimized interfaces for production-scale environments.",
   "skillGroups": [
     {
       "title": "Frontend",
@@ -18,7 +18,19 @@
         "HTML5",
         "CSS3",
         "Tailwind CSS",
-        "Material UI"
+        "Material UI",
+        "Node.js",
+        "Express.js",
+        "GraphQL",
+        "REST APIs",
+        "Responsive Design",
+        "Cross-Browser Compatibility",
+        "Accessibility (WCAG 2.1)",
+        "SEO Optimization",
+        "docker",
+        "CI/CD",
+        "Git",
+        "Agile/Scrum"
       ]
     },
     {
